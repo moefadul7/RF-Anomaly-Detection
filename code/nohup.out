@@ -1,0 +1,88 @@
+[I 17:36:39.298 NotebookApp] Serving notebooks from local directory: /home/engmo/Projects/Anomaly_Detection/code
+[I 17:36:39.298 NotebookApp] Jupyter Notebook 6.4.8 is running at:
+[I 17:36:39.298 NotebookApp] http://localhost:8888/?token=52dde1bbfe63b706e815e630dcc1ba41ffb43b1b2c59320a
+[I 17:36:39.298 NotebookApp]  or http://127.0.0.1:8888/?token=52dde1bbfe63b706e815e630dcc1ba41ffb43b1b2c59320a
+[I 17:36:39.298 NotebookApp] Use Control-C to stop this server and shut down all kernels (twice to skip confirmation).
+[C 17:36:39.304 NotebookApp] 
+    
+    To access the notebook, open this file in a browser:
+        file:///home/engmo/.local/share/jupyter/runtime/nbserver-267544-open.html
+    Or copy and paste one of these URLs:
+        http://localhost:8888/?token=52dde1bbfe63b706e815e630dcc1ba41ffb43b1b2c59320a
+     or http://127.0.0.1:8888/?token=52dde1bbfe63b706e815e630dcc1ba41ffb43b1b2c59320a
+[I 17:36:54.602 NotebookApp] 302 GET /?token=52dde1bbfe63b706e815e630dcc1ba41ffb43b1b2c59320a (127.0.0.1) 0.470000ms
+[W 17:36:59.794 NotebookApp] Notebook Anomaly_Detection_MultiLabel.ipynb is not trusted
+[I 17:36:59.950 NotebookApp] Kernel started: f16fd56e-5787-48ce-9add-9c30e654a859, name: .tf
+2025-07-30 17:37:05.322718: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:467] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+E0000 00:00:1753897025.340530  267648 cuda_dnn.cc:8579] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+E0000 00:00:1753897025.345738  267648 cuda_blas.cc:1407] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+W0000 00:00:1753897025.359447  267648 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1753897025.359464  267648 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1753897025.359466  267648 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1753897025.359467  267648 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+[I 17:39:00.397 NotebookApp] Saving file at /Anomaly_Detection_MultiLabel.ipynb
+[I 17:45:00.413 NotebookApp] Saving file at /Anomaly_Detection_MultiLabel.ipynb
+[I 17:46:59.964 NotebookApp] Saving file at /Anomaly_Detection_MultiLabel.ipynb
+[I 17:48:59.964 NotebookApp] Saving file at /Anomaly_Detection_MultiLabel.ipynb
+[I 17:50:59.978 NotebookApp] Saving file at /Anomaly_Detection_MultiLabel.ipynb
+[W 18:18:00.462 NotebookApp] WebSocket ping timeout after 119960 ms.
+[I 18:18:05.467 NotebookApp] Starting buffering for f16fd56e-5787-48ce-9add-9c30e654a859:e4d8e9d9140447938cb52e58cfd40c6c
+[I 18:38:11.815 NotebookApp] Restoring connection for f16fd56e-5787-48ce-9add-9c30e654a859:e4d8e9d9140447938cb52e58cfd40c6c
+[I 18:39:00.373 NotebookApp] Saving file at /Anomaly_Detection_MultiLabel.ipynb
+[I 18:40:59.930 NotebookApp] Saving file at /Anomaly_Detection_MultiLabel.ipynb
+[I 18:42:59.932 NotebookApp] Saving file at /Anomaly_Detection_MultiLabel.ipynb
+[I 18:55:00.384 NotebookApp] Saving file at /Anomaly_Detection_MultiLabel.ipynb
+[I 18:56:59.929 NotebookApp] Saving file at /Anomaly_Detection_MultiLabel.ipynb
+[I 18:58:59.920 NotebookApp] Saving file at /Anomaly_Detection_MultiLabel.ipynb
+[I 19:00:59.910 NotebookApp] Saving file at /Anomaly_Detection_MultiLabel.ipynb
+[I 19:02:59.928 NotebookApp] Saving file at /Anomaly_Detection_MultiLabel.ipynb
+[I 19:04:59.908 NotebookApp] Saving file at /Anomaly_Detection_MultiLabel.ipynb
+[I 19:06:59.919 NotebookApp] Saving file at /Anomaly_Detection_MultiLabel.ipynb
+[I 19:13:00.336 NotebookApp] Saving file at /Anomaly_Detection_MultiLabel.ipynb
+[I 19:14:59.901 NotebookApp] Saving file at /Anomaly_Detection_MultiLabel.ipynb
+[I 19:16:59.912 NotebookApp] Saving file at /Anomaly_Detection_MultiLabel.ipynb
+[I 19:18:59.904 NotebookApp] Saving file at /Anomaly_Detection_MultiLabel.ipynb
+[I 19:20:59.902 NotebookApp] Saving file at /Anomaly_Detection_MultiLabel.ipynb
+[I 19:22:59.904 NotebookApp] Saving file at /Anomaly_Detection_MultiLabel.ipynb
+[I 19:29:00.322 NotebookApp] Saving file at /Anomaly_Detection_MultiLabel.ipynb
+[I 19:30:59.898 NotebookApp] Saving file at /Anomaly_Detection_MultiLabel.ipynb
+[I 19:32:59.890 NotebookApp] Saving file at /Anomaly_Detection_MultiLabel.ipynb
+[I 19:34:59.897 NotebookApp] Saving file at /Anomaly_Detection_MultiLabel.ipynb
+[I 19:36:59.904 NotebookApp] Saving file at /Anomaly_Detection_MultiLabel.ipynb
+[I 19:39:00.330 NotebookApp] Saving file at /Anomaly_Detection_MultiLabel.ipynb
+[I 19:40:59.887 NotebookApp] Saving file at /Anomaly_Detection_MultiLabel.ipynb
+[I 19:42:59.890 NotebookApp] Saving file at /Anomaly_Detection_MultiLabel.ipynb
+[I 19:44:59.889 NotebookApp] Saving file at /Anomaly_Detection_MultiLabel.ipynb
+[I 19:47:00.469 NotebookApp] Saving file at /Anomaly_Detection_MultiLabel.ipynb
+[I 19:48:59.878 NotebookApp] Saving file at /Anomaly_Detection_MultiLabel.ipynb
+[I 19:50:59.883 NotebookApp] Saving file at /Anomaly_Detection_MultiLabel.ipynb
+[I 19:59:00.300 NotebookApp] Saving file at /Anomaly_Detection_MultiLabel.ipynb
+[I 20:00:59.879 NotebookApp] Saving file at /Anomaly_Detection_MultiLabel.ipynb
+[I 20:02:59.884 NotebookApp] Saving file at /Anomaly_Detection_MultiLabel.ipynb
+[I 20:09:00.380 NotebookApp] Saving file at /Anomaly_Detection_MultiLabel.ipynb
+[I 20:10:59.863 NotebookApp] Saving file at /Anomaly_Detection_MultiLabel.ipynb
+[I 20:12:59.869 NotebookApp] Saving file at /Anomaly_Detection_MultiLabel.ipynb
+[I 20:15:00.453 NotebookApp] Saving file at /Anomaly_Detection_MultiLabel.ipynb
+[I 20:16:59.863 NotebookApp] Saving file at /Anomaly_Detection_MultiLabel.ipynb
+[I 20:23:00.284 NotebookApp] Saving file at /Anomaly_Detection_MultiLabel.ipynb
+[I 20:24:59.854 NotebookApp] Saving file at /Anomaly_Detection_MultiLabel.ipynb
+[I 20:28:59.863 NotebookApp] Saving file at /Anomaly_Detection_MultiLabel.ipynb
+2025-07-30 20:29:17.472731: E external/local_xla/xla/stream_executor/cuda/cuda_platform.cc:51] failed call to cuInit: INTERNAL: CUDA error: Failed call to cuInit: UNKNOWN ERROR (303)
+[I 20:30:59.856 NotebookApp] Saving file at /Anomaly_Detection_MultiLabel.ipynb
+[I 20:32:59.852 NotebookApp] Saving file at /Anomaly_Detection_MultiLabel.ipynb
+[W 20:40:41.819 NotebookApp] WebSocket ping timeout after 119963 ms.
+[I 20:40:46.822 NotebookApp] Starting buffering for f16fd56e-5787-48ce-9add-9c30e654a859:e4d8e9d9140447938cb52e58cfd40c6c
+[IPKernelApp] WARNING | Parent appears to have exited, shutting down.
+[I 22:52:56.645 NotebookApp] Serving notebooks from local directory: /home/engmo/Projects/Anomaly_Detection/code
+[I 22:52:56.645 NotebookApp] Jupyter Notebook 6.4.8 is running at:
+[I 22:52:56.645 NotebookApp] http://localhost:8888/?token=9891df36b380217a4fc1639c0c3d1eeed905320721ffb6fd
+[I 22:52:56.645 NotebookApp]  or http://127.0.0.1:8888/?token=9891df36b380217a4fc1639c0c3d1eeed905320721ffb6fd
+[I 22:52:56.645 NotebookApp] Use Control-C to stop this server and shut down all kernels (twice to skip confirmation).
+[C 22:52:56.649 NotebookApp] 
+    
+    To access the notebook, open this file in a browser:
+        file:///home/engmo/.local/share/jupyter/runtime/nbserver-285626-open.html
+    Or copy and paste one of these URLs:
+        http://localhost:8888/?token=9891df36b380217a4fc1639c0c3d1eeed905320721ffb6fd
+     or http://127.0.0.1:8888/?token=9891df36b380217a4fc1639c0c3d1eeed905320721ffb6fd
